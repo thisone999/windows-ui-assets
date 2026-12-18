@@ -37,17 +37,7 @@ Files have been extracted from official ISO files or from systems installed on V
 | Cursors                                                                                                                           | `%WINDIR%\Cursors`                                                                                                                                                                                |
 | Sounds                                                                                                                            | `%WINDIR%\Media`                                                                                                                                                                                  |
 
-## ⚠️ Legal Notice
 
-All trademarks, images and sounds are the property of **Microsoft Corporation**. \
-These resources are provided here for archival, educational, and personal use only. \
-Commercial use of these assets may violate Microsoft's End User License Agreement (EULA).
-
-## 📜 License
-
-Repository structure and Markdown files (this README and preview tables) are released under the **MIT License**. \
-All graphical and audio materials extracted from Windows remain subject to Microsoft's original licensing terms. \
-This repository does not claim ownership of any Microsoft content.
 
 ## 🔄 Repository Renamed
 
